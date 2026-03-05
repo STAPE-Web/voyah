@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Официальный сайт компании Voyah Automobile</title>
+    <meta name="keywords" content="" />
+    <meta name="description" content="" />
+    <link rel="icon" href="/assets/favicon.ico">
+    <meta name="viewport"
+        content="width=device-width,initial-scale=1.0,maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- CSS -->
+    <link rel="preload" href="/styles/main.css" as="style">
+    <link rel="preload" href="/styles/header.css" as="style">
+    <link rel="preload" href="/styles/ui.css" as="style">
+    <link rel="preload" href="/styles/sliders.css" as="style">
+
+    <link rel="stylesheet" href="/styles/ui.css">
+    <link rel="stylesheet" href="/styles/header.css">
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/sliders.css">
+    <link rel="stylesheet" href="/styles/footer.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/styles/footer.css">
+    </noscript>
+
+    <!-- JS -->
+    <script src="/components/Icons.js" defer></script> <!-- <app-icon> -->
+    <script src="/components/Buttons.js" defer></script> <!-- <app-button> -->
+    <script src="/components/Header.js" defer></script> <!-- <app-header> -->
+    <script src="/components/Sliders/Section.js" defer></script> <!-- <section-slider> -->
+    <script src="/components/Sliders/WithArrows.js" defer></script> <!-- <arrows-slider> -->
+    <script src="/components/Sliders/Default.js" defer></script> <!-- <default-slider> -->
+    <script src="/components/Sliders/List.js" defer></script> <!-- <list-slider> -->
+    <script src="/components/Video.js" defer></script> <!-- <app-video> -->
+    <script src="/components/Footer.js" defer></script> <!-- <app-footer> -->
+    <script src="/components/NavButtons.js" defer></script> <!-- <app-nav-buttons> -->
+</head>
+
+<body>
+    <app-header></app-header>
+
+    <!-- Hero -->
+    <section class="Home_Hero">
+        <section-slider>
+            <section-slide title="New Era" description="Флагманский шестиместный внедорожник New Era"
+                img="/assets/images/home/hero/1.png" video="/assets/video/home/hero/1.mp4" link="/models/free/">
+            </section-slide>
+
+            <section-slide title="New Dreamer 26" description="Флагманский седан новой эры"
+                img="/assets/images/home/hero/2.png" video="/assets/video/home/hero/2.mp4" link="/models/free/">
+            </section-slide>
+
+            <section-slide title="Chasing Light L" description="Флагманский седан новой эры"
+                img="/assets/images/home/hero/3.png" video="/assets/video/home/hero/3.mp4" link="/models/free/">
+            </section-slide>
+
+            <section-slide title="Voyah Free+"
+                description="Внедорожник, оснащенный интеллектуальной системой управления Huawei Qiankun и операционной системой HarmonyOS."
+                img="/assets/images/home/hero/4.png" video="/assets/video/home/hero/4.mp4" link="/models/free/">
+            </section-slide>
+
+            <section-slide title="New Lantu Zhiyin"
+                description="Оснащенный интеллектуальной системой управления Huawei Qiankun и операционной системой HarmonyOS Cockpit, этот полностью электрический внедорожник"
+                img="/assets/images/home/hero/5.png" video="/assets/video/home/hero/5.mp4" link="/models/free/">
+            </section-slide>
+        </section-slider>
+    </section>
+
+    <!-- About -->
+    <section class="Home_About">
+        <img src="/assets/images/home/about/1.png" alt="">
+
+        <h2>Привет, мир! Я — Voyah!</h2>
+        <p>Высококлассный бренд интеллектуальных новых источников энергии, созданный компанией Dongfeng Motor.</p>
+        <app-button>Подробнее о бренде</app-button>
+    </section>
+
+    <!-- Models -->
+    <section class="Home_Models">
+        <h2 class="SubTitle">Ознакомьтесь с моделями Voyah.</h2>
+
+        <arrows-slider>
+            <arrows-slide model="Ланту Тайшань" img="/assets/images/home/models/1.png" link="/models/free/"
+                specs="5230|мм|Длина автомобиля; 2025|мм|Ширина автомобиля; 1817|мм|Высота автомобиля">
+            </arrows-slide>
+
+            <arrows-slide model="Voyah Dreamer 26" img="/assets/images/home/models/2.png" link="/models/free/"
+                specs="5315|мм|Длина автомобиля; 1998|мм|Ширина автомобиля; 1800|мм|Высота автомобиля">
+            </arrows-slide>
+
+            <arrows-slide model="Lantu Chasing Light L" img="/assets/images/home/models/3.png" link="/models/free/"
+                specs="5125|мм|Длина автомобиля; 1985|мм|Ширина автомобиля; 1505|мм|Высота автомобиля">
+            </arrows-slide>
+
+            <arrows-slide model="Voyah FREE+" img="/assets/images/home/models/4.png" link="/models/free/"
+                specs="4915|мм|Длина автомобиля; 1960|мм|Ширина автомобиля; 1645|мм|Высота автомобиля">
+            </arrows-slide>
+
+            <arrows-slide model="Voyah FREE" img="/assets/images/home/models/5.png" link="/models/free/"
+                specs="4810|мм|Длина автомобиля; 1900|мм|Ширина автомобиля; 1636|мм|Высота автомобиля">
+            </arrows-slide>
+        </arrows-slider>
+    </section>
+
+    <!-- Advantages -->
+    <section class="Home_Advantages">
+        <h2 class="SubTitle">Ланту Энергетика</h2>
+        <p>Позвольте пользователям наслаждаться наилучшим опытом пополнения запасов энергии, который является более
+            эффективным, быстрым, интеллектуальным и энергосберегающим.</p>
+
+        <div class="Values">
+            <div>
+                <h4>1 540 000+ <span>зарядных станций</span></h4>
+                <p>Объединенные ресурсы для зарядки</p>
+            </div>
+
+            <div>
+                <h4>16 000+ <span>зарядных станций</span></h4>
+                <p>Сверхбыстрые зарядные ресурсы</p>
+            </div>
+
+            <div>
+                <h4><span>Более</span> 5.3 <span>млрд кВт·ч</span></h4>
+                <p>Совокупная энергия, поставленная пользователям</p>
+            </div>
+
+            <div>
+                <h4><span>Более</span> 170 000 <span>тонн</span></h4>
+                <p>Совокупное сокращение выбросов углекислого газа</p>
+            </div>
+        </div>
+
+        <app-video src="/assets/video/test.mp4"></app-video>
+    </section>
+
+    <!-- Technologes -->
+    <section class="Home_Technologes">
+        <h2 class="SubTitle">Изучите технологии Voyah.</h2>
+        <p>Voyah — это не только пионер среди центральных государственных предприятий в секторе электромобилей, но и
+            новый эталон трансформации и модернизации зрелых китайских автопроизводителей, а также успешный пример
+            реализации концепции «Пять новых модернизаций» Dongfeng Motor Group: облегчение конструкции, электрификация,
+            интеллектуализация, связь и совместное использование.</p>
+
+        <default-slider>
+            <default-slide model="ESSA Native Intelligent Electric Architecture" type="video"
+                description="Врожденный интеллект | Максимальная безопасность | Управление по желанию | Комфорт во всех отношениях"
+                src="/assets/video/test.mp4"></default-slide>
+            <default-slide model="Архитектура Тяньюаня"
+                description="Высокоэффективная центральная нервная система | Гибкая система | Интеллектуальная взаимосвязь | Открытое и совместное творчество"
+                type="video" src="/assets/video/test.mp4"></default-slide>
+        </default-slider>
+    </section>
+
+
+    <!-- Service -->
+    <section class="Home_Service">
+        <h2 class="SubTitle">Воя Сервис</h2>
+        <p>Относитесь к каждой детали с искренностью и выполняйте каждое обещание со всей серьезностью.</p>
+
+        <div class="Home_ServiceList">
+            <div class="Home_ServiceItem">
+                <div><img src="/assets/images/home/service/1.png" alt="" loading="lazy"></div>
+                <p>Искренний прием</p>
+            </div>
+
+            <div class="Home_ServiceItem">
+                <div><img src="/assets/images/home/service/2.png" alt="" loading="lazy"></div>
+                <p>Ощущение ритуала в процессе передачи</p>
+            </div>
+
+            <div class="Home_ServiceItem">
+                <div><img src="/assets/images/home/service/3.png" alt="" loading="lazy"></div>
+                <p>Круглосуточная защита</p>
+            </div>
+
+            <div class="Home_ServiceItem">
+                <div><img src="/assets/images/home/service/4.png" alt="" loading="lazy"></div>
+                <p>Профессиональная команда</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- News -->
+    <section class="Home_News">
+        <h2 class="SubTitle">Новости сообщества</h2>
+        <p>Последние новости и обсуждения среди автолюбителей о владении автомобилем.</p>
+
+        <div class="Home_NewsList">
+            <div class="Home_NewsItem">
+                <div><img src="/assets/images/home/news/1.png" alt="" loading="lazy"></div>
+
+                <div class="Home_NewsItemBox">
+                    <div>
+                        <h3>Истории автовладельцев | «Причальное сообщество» президента Ли Пэна и 6000 автовладельцев
+                        </h3>
+                        <p>Пять покупок Lantu – свидетельство нашей дружбы.</p>
+                    </div>
+
+                    <app-button type="transparent">Подробнее
+                        <app-icon name="arrow-right" size="16"></app-icon>
+                    </app-button>
+                </div>
+            </div>
+
+            <div class="Home_NewsItem">
+                <div><img src="/assets/images/home/news/2.png" alt="" loading="lazy"></div>
+
+                <div class="Home_NewsItemBox">
+                    <h3>Истории автовладельцев | Когда эстетика дизайна встречается с мастерством</h3>
+                    <p>Глубокое созвучие Лю Линфэна с тремя Ланту БЕСПЛАТНО</p>
+
+                    <app-button type="transparent">Подробнее
+                        <app-icon name="arrow-right" size="16"></app-icon>
+                    </app-button>
+                </div>
+            </div>
+
+            <div class="Home_NewsItem">
+                <div><img src="/assets/images/home/news/3.png" alt="" loading="lazy"></div>
+
+                <div class="Home_NewsItemBox">
+                    <h3>История автовладельца | Путь к мечте стримера, ведущего прямые эфиры о ювелирных украшениях</h3>
+                    <p>Отправляйтесь в жизненное путешествие вместе с Voyah FREE 318 в качестве вашего спутника.</p>
+
+                    <app-button type="transparent">Подробнее
+                        <app-icon name="arrow-right" size="16"></app-icon>
+                    </app-button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Global -->
+    <section class="Home_Global">
+        <div class="Home_GlobalBox">
+            <h2 class="SubTitle">Китай – лидер, глобальное присутствие</h2>
+            <p>Китайский бренд высококлассных интеллектуальных автомобилей на новых источниках энергии, наиболее быстро
+                вышедший с внутреннего рынка на зарубежные рынки.</p>
+
+            <app-button type="outline">Официальный сайт</app-button>
+        </div>
+
+        <img src="/assets/images/home/global/map.png" alt="" loading="lazy">
+
+        <list-slider>
+            <list-slide model="Европа"
+                items="Норвегия, Португалия, Испания, Италия, Швейцария, Финляндия, Нидерланды, Бельгия, Германия, Польша, Чешская Республика, Словакия, Венгрия, Словения, Болгария, Латвия, Эстония, Литва, Молдова, Босния и Герцеговина, Греция">
+            </list-slide>
+            <list-slide model="Ближний Восток" items="ОАЭ, Катар, Саудовская Аравия, Оман, Кувейт, Бахрейн, Иордания">
+            </list-slide>
+            <list-slide model="Африка" items="Египет, Ангола">
+            </list-slide>
+            <list-slide model="Америка" items="Панама, Колумбия, Коста-Рика">
+            </list-slide>
+            <list-slide model="Азия"
+                items="Китай, Азербайджан, Узбекистан, Казахстан, Туркменистан, Армения, Мьянма, Лаос, Камбоджа">
+            </list-slide>
+        </list-slider>
+    </section>
+
+    <!-- Footer -->
+    <app-footer></app-footer>
+
+    <!-- NavButtons -->
+    <app-nav-buttons></app-nav-buttons>
+</body>
+
+</html>

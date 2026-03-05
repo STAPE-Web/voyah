@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Запишитесь на тест-драйв</title>
+    <meta name="keywords" content="" />
+    <meta name="description" content="" />
+    <link rel="icon" href="/assets/favicon.ico">
+    <meta name="viewport"
+        content="width=device-width,initial-scale=1.0,maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- CSS -->
+    <link rel="preload" href="/styles/main.css" as="style">
+    <link rel="preload" href="/styles/header.css" as="style">
+    <link rel="preload" href="/styles/ui.css" as="style">
+
+    <link rel="stylesheet" href="/styles/ui.css">
+    <link rel="stylesheet" href="/styles/header.css">
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/footer.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/styles/footer.css">
+    </noscript>
+
+    <!-- JS -->
+    <script src="/components/Icons.js" defer></script> <!-- <app-icon> -->
+    <script src="/components/Buttons.js" defer></script> <!-- <app-button> -->
+    <script src="/components/Header.js" defer></script> <!-- <app-header> -->
+    <script src="/components/Footer.js" defer></script> <!-- <app-footer> -->
+    <script src="/main.js" defer></script>
+</head>
+
+<body class="ActiveHeader">
+    <app-header></app-header>
+
+    <section class="BookSection">
+        <div class="Book_Model">
+            <img src="/assets/images/models/newDreamer26/hero.png" alt="">
+
+            <div class="Book_Box">
+                <h2>2026 Voyah Dreamer</h2>
+                <p>Флагманский минивэн новой эры</p>
+            </div>
+        </div>
+
+        <div class="Book_Form">
+            <h3>Запишитесь на тест-драйв</h3>
+
+            <form id="tg-form" onsubmit="return false;">
+                <input type="text" id="loc" placeholder="Ваше местоположение">
+                <input type="text" id="name" placeholder="Ваше имя">
+                <input type="text" id="phone" placeholder="Ваш номер телефона">
+
+                <p>Пожалуйста, заполните свои контактные данные, чтобы компания Voyah Mate могла как можно скорее
+                    запланировать для вас тест-драйв.</p>
+
+                <app-button onclick="sendTelegram(event)">Запишитесь на тест-драйв</app-button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <app-footer></app-footer>
+</body>
+
+</html>

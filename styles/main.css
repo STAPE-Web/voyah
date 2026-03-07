@@ -681,6 +681,10 @@ html {
         padding-left: 80px;
         padding-right: 80px;
     }
+
+    .Model_Grid {
+        padding: 100px 20px;
+    }
 }
 
 @media (max-width: 1024px) {
@@ -734,6 +738,20 @@ html {
     .Book_Form {
         max-width: 100%;
         padding: 60px 40px;
+    }
+
+    .Model_Column,
+    .Model_Row {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .Model_Item {
+        width: 100%;
+    }
+
+    .Model_InfoList {
+        padding: 100px 20px;
     }
 }
 
@@ -833,12 +851,19 @@ html {
         padding: 40px 20px;
     }
 
-    .Book_Form h3 {
+    .Book_Form h3,
+    .Model_GroupGrid div h3,
+    .Model_GroupBox>h3 {
         text-align: center;
     }
 
     .Book_Form form input {
         height: 50px;
+    }
+
+    .Model_SliderBox p,
+    .Model_GroupBox p {
+        text-align: center;
     }
 }
 

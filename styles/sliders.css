@@ -680,10 +680,45 @@ color-slider .ColorSlider .ColorItem.active p {
     default-slider .DefaultSlider .List,
     list-slider .ListSlider .List,
     arrows-slider .List {
+        width: 100%;
         gap: 30px;
-        overflow-x: auto;
+        overflow-x: scroll;
         justify-content: flex-start;
         padding: 10px 20px;
+    }
+
+    default-slider .DefaultSlider .NavBox {
+        width: 100%;
+    }
+
+    color-slider .ColorSlider .DisplayArea {
+        height: 200px;
+    }
+
+    color-slider .ColorSlider .ColorNavigation {
+        overflow-x: scroll;
+        justify-content: flex-start;
+    }
+
+    default-slider .DefaultSlider .DescriptionArea {
+        min-height: 200px;
+    }
+
+    default-slider .DefaultSlider .DisplayArea video {
+        height: 100%;
+        object-fit: cover;
+    }
+
+    default-slider .DefaultSlider .DisplayArea app-video {
+        height: 100%;
+    }
+
+    list-slider .ListSlider .NavBox {
+        width: 100%;
+    }
+
+    color-slider .ColorSlider .ColorItem p {
+        font-size: 14px
     }
 }
 
@@ -734,18 +769,22 @@ color-slider .ColorSlider .ColorItem.active p {
         width: 100%;
     }
 
-    arrows-slider .Buttons button {
+    arrows-slider .Buttons button,
+    arrows-slider .Buttons app-button {
         width: 100%;
     }
 
     default-slider .DefaultSlider .DisplayArea {
         height: 400px;
-        border-radius: 0;
     }
 
     default-slider .DefaultSlider .List p,
     list-slider .ListSlider .List p,
     arrows-slider .List p {
         font-size: 16px;
+    }
+
+    arrows-slider .ArrowsSlider {
+        padding: 0;
     }
 }
